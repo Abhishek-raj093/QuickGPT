@@ -9,6 +9,7 @@ const Loading = () => {
     const timeout = setTimeout(()=>{
       navigate('/')
     },8000)
+    return ()=> clearTimeout(timeout)
   },[])
 
   return (
