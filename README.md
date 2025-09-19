@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="client/src/assets/hero.png" alt="Project Banner" />
+  <img src="client/src/assets/Hero.png" alt="Project Banner" />
 </p>
 
 <div align="center">
