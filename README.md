@@ -53,41 +53,67 @@ QuickGPT is a full-stack AI-powered chat application that enables users to inter
 
 ## 🛠️ Tech Stack & Documentation
 
-### **Frontend**
+### **Frontend Technologies**
 
 - **React**  
+  A popular JavaScript library for building user interfaces, especially single-page applications.  
   [Official Documentation](https://react.dev/)
+
 - **Vite**  
+  A fast build tool and development server for modern web projects, offering instant server start and lightning-fast hot module replacement.  
   [Official Documentation](https://vitejs.dev/)
-- **Context API (React)**  
-  [Official Documentation](https://react.dev/reference/react/useContext)
+
 - **Tailwind CSS**  
+  A utility-first CSS framework for rapidly building custom user interfaces with low-level utility classes.  
   [Official Documentation](https://tailwindcss.com/)
+
 - **Axios**  
+  A promise-based HTTP client for the browser and Node.js, used for making API requests from the frontend.  
   [Official Documentation](https://axios-http.com/docs/intro)
 
-### **Backend**
+- **React Context API**  
+  Enables global state management in React applications without prop drilling.  
+  [Official Documentation](https://react.dev/reference/react/useContext)
+
+---
+
+### **Backend Technologies**
 
 - **Node.js**  
+  A JavaScript runtime built on Chrome's V8 engine, allowing server-side scripting and building scalable network applications.  
   [Official Documentation](https://nodejs.org/en/docs)
+
 - **Express.js**  
+  A minimal and flexible Node.js web application framework that provides robust features for building APIs and web servers.  
   [Official Documentation](https://expressjs.com/)
+
 - **MongoDB**  
+  A NoSQL document-oriented database designed for scalability and flexibility, storing data in JSON-like documents.  
   [Official Documentation](https://www.mongodb.com/docs/)
+
 - **Mongoose**  
+  An ODM (Object Data Modeling) library for MongoDB and Node.js, providing schema-based solutions for modeling application data.  
   [Official Documentation](https://mongoosejs.com/docs/)
+
 - **jsonwebtoken (JWT)**  
+  A library for generating and verifying JSON Web Tokens, used for secure authentication and authorization.  
   [Official Documentation](https://github.com/auth0/node-jsonwebtoken)
+
 - **dotenv**  
+  Loads environment variables from a `.env` file into `process.env`, keeping sensitive configuration out of source code.  
   [Official Documentation](https://github.com/motdotla/dotenv)
+
 - **Stripe API**  
+  A powerful API for handling online payments, subscriptions, and financial transactions.  
   [Official Documentation](https://stripe.com/docs/api)
+
 - **ImageKit API**  
+  A real-time image optimization and transformation API for fast and reliable image delivery.  
   [Official Documentation](https://docs.imagekit.io/)
+
 - **OpenAI API (Gemini API Key)**  
+  Provides access to advanced AI models for text and image generation.  
   [Official Documentation](https://platform.openai.com/docs/)
-- **Vercel**  
-  [Official Documentation](https://vercel.com/docs)
 
 ---
 
