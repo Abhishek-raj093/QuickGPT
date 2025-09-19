@@ -63,7 +63,7 @@ export const getUser = async (req, res)=>{
 export const getPublishedImages = async (req, res)=>{
     try {
         const publishedImageMessages = await Chat.aggregate([
-            {$unwind: '#messages'},
+            {$unwind: '$messages'},
             {
                 $match: {
                     "messages.isImage": true,
